@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import { env } from 'expo-env';
 import { StyleSheet, View, Text } from 'react-native';
 import MQTTService from './src/services/mqttService';
 import StatusModal from './src/components/StatusModal';
@@ -18,6 +17,7 @@ export default function App() {
   const mqttConfig = {
     host: '2ac8cddd15b245dda62681171c6c70e3.s1.eu.hivemq.cloud',
     port: 8884,
+    path: '/mqtt',
     user: 'aluno_etec',
     pass: 'Aa123456',
     clientId: 'RN_App_' + Math.random(),
